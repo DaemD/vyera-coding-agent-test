@@ -4,9 +4,9 @@ export default function HomePage() {
   return (
     <>
       <Hero
-        title="Welcome to Northgate"
-        subtitle="We provide security."
-        ctaText="Find out more"
+        title="SIA-licensed security officers on site within 2 hours"
+        subtitle="Manned guarding, mobile patrols and key holding across London, with no minimum contract."
+        ctaText="Get a quote in one business day"
         ctaHref="/about"
       />
       <section>
