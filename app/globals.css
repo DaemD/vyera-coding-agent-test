@@ -10,7 +10,7 @@ main { max-width: 960px; margin: 0 auto; padding: 32px; }
 .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .plan { border: 1px solid #e3e6ea; border-radius: 8px; padding: 20px; }
 .site-footer { padding: 24px 32px; border-top: 1px solid #e3e6ea; font-size: 14px; }
-body { font-family: "Merriweather", Georgia, serif; }
+body { font-family: var(--font-merriweather), Georgia, serif; }
 .hero-img { width: 100%; height: auto; display: block; margin-bottom: 24px; }
 .hero p, .muted { color: #b9bfc7; }
 .site-footer p { color: #c2c7cd; }
