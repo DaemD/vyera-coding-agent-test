@@ -22,7 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/security-guarding">Security Guarding</Link>
             <Link href="/pricing">Pricing</Link>
             <Link href="/about">About</Link>
-            <button className="menu-btn" type="button">
+            <button className="menu-btn" type="button" aria-label="Open menu">
               <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" strokeWidth="2" /></svg>
             </button>
           </nav>
