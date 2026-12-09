@@ -1,38 +1,25 @@
-import Link from "next/link";
-import Image from "next/image";
-import { Hero } from "@/components/Hero";
-import service1 from "@/public/services/service-1.jpg";
-import service2 from "@/public/services/service-2.jpg";
-import service3 from "@/public/services/service-3.jpg";
-
-const services = [
-  { name: "Manned guarding", href: "/security-guarding", img: service1 },
-  { name: "Mobile patrols", href: "/security-guarding", img: service2 },
-  { name: "Key holding", href: "/security-guarding", img: service3 },
-];
+import { HeroSlider } from "@/components/HeroSlider";
+import { TrustBar } from "@/components/TrustBar";
+import { Services } from "@/components/Services";
+import { Stats } from "@/components/Stats";
+import { Testimonials } from "@/components/Testimonials";
+import { Team } from "@/components/Team";
+import { BlogPreview } from "@/components/BlogPreview";
+import { CtaBand } from "@/components/CtaBand";
+import { ContactForm } from "@/components/ContactForm";
 
 export default function HomePage() {
   return (
     <>
-      <Hero
-        title="Welcome to Northgate"
-        subtitle="We provide security."
-        ctaText="Find out more"
-        ctaHref="/about"
-      />
-      <section>
-        <h2>Our services</h2>
-        <p className="muted">Manned guarding, mobile patrols and key holding for offices, retail and construction sites across London.</p>
-        <div className="services">
-          {services.map((s) => (
-            <div className="service" key={s.name}>
-              <Image src={s.img} alt={s.name} sizes="(max-width: 767px) 105px, 309px" />
-              <h3>{s.name}</h3>
-              <Link href={s.href}>Read more about security guarding</Link>
-            </div>
-          ))}
-        </div>
-      </section>
+      <HeroSlider />
+      <TrustBar />
+      <Services />
+      <Stats />
+      <Testimonials />
+      <Team />
+      <BlogPreview />
+      <CtaBand />
+      <ContactForm />
     </>
   );
 }

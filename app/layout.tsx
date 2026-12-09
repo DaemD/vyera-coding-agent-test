@@ -1,36 +1,36 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { Merriweather } from "next/font/google";
-import { ChatLauncher } from "@/components/ChatLauncher";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { CookieBanner } from "@/components/CookieBanner";
 import "./globals.css";
 
-const merriweather = Merriweather({ subsets: ["latin"], weight: ["400", "700"], display: "swap" });
-
 export const metadata: Metadata = {
-  title: "Northgate Guarding",
-  description: "Security services.",
+  title: "Northgate Guarding | Security services in London",
 };
+
+const countUp =
+  "jQuery(function($){$('.stat-num').each(function(){var el=$(this),n=+el.data('to');$({v:0}).animate({v:n},{duration:1200,step:function(v){el.text(Math.round(v))}})});});";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-GB">
-      <body className={merriweather.className}>
-        <header className="site-header">
-          <Link href="/" className="logo">Northgate Guarding</Link>
-          <nav>
-            <Link href="/security-guarding">Security Guarding</Link>
-            <Link href="/pricing">Pricing</Link>
-            <Link href="/about">About</Link>
-            <button className="menu-btn" type="button" aria-label="Open menu">
-              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" strokeWidth="2" /></svg>
-            </button>
-          </nav>
-        </header>
+      <head>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Dancing+Script&display=block" />
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
+        <script src="/vendor/cookie-consent.js"></script>
+        <script src="/vendor/analytics.js"></script>
+        <script src="/vendor/legacy-widget.js"></script>
+        <script dangerouslySetInnerHTML={{ __html: "window.NorthgateWidget.init('#chat');" }} />
+      </head>
+      <body>
+        <Header />
         <main>{children}</main>
-        <ChatLauncher />
-        <footer className="site-footer">
-          <p>Northgate Guarding Ltd, 14 Example Street, London EC1A 1AA. Tel 020 7946 0000.</p>
-        </footer>
+        <div id="chat"></div>
+        <Footer />
+        <CookieBanner />
+        <script src="/vendor/reviews-widget.js"></script>
+        <script dangerouslySetInnerHTML={{ __html: countUp }} />
       </body>
     </html>
   );

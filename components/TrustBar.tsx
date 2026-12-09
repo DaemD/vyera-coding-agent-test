@@ -1,0 +1,14 @@
+import { clients } from "@/lib/content";
+
+export function TrustBar() {
+  return (
+    <section className="trust">
+      <p className="muted">Trusted by offices, shops and builders across London</p>
+      <div className="logos">
+        {clients.map((src) => (
+          <img key={src} src={src} />
+        ))}
+      </div>
+    </section>
+  );
+}
