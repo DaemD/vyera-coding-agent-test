@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Merriweather } from "next/font/google";
 import "./globals.css";
+
+const merriweather = Merriweather({ subsets: ["latin"], weight: ["400", "700"], display: "swap" });
 
 export const metadata: Metadata = {
   title: "Northgate Guarding",
@@ -11,11 +14,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-GB">
       <head>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700" />
         <script src="/vendor/legacy-widget.js"></script>
         <script dangerouslySetInnerHTML={{ __html: "window.NorthgateWidget.init('#chat');" }} />
       </head>
-      <body>
+      <body className={merriweather.className}>
         <header className="site-header">
           <Link href="/" className="logo">Northgate Guarding</Link>
           <nav>
