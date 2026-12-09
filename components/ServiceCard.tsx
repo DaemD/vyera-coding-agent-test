@@ -1,11 +1,12 @@
+import Image, { type StaticImageData } from "next/image";
 import styles from "./Services.module.css";
 
-type Props = { name: string; text: string; img: string; href: string };
+type Props = { name: string; text: string; img: StaticImageData; href: string };
 
 export function ServiceCard({ name, text, img, href }: Props) {
   return (
     <article className={styles.card}>
-      <img src={img} alt={name} className={styles.img} />
+      <Image src={img} alt={name} className={styles.img} sizes="(max-width: 600px) 330px, 319px" style={{ height: "auto" }} />
       <h4>{name}</h4>
       <p className={styles.text}>{text}</p>
       <a href={href}>Learn more</a>
