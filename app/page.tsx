@@ -1,10 +1,14 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Hero } from "@/components/Hero";
+import service1 from "@/public/services/service-1.jpg";
+import service2 from "@/public/services/service-2.jpg";
+import service3 from "@/public/services/service-3.jpg";
 
 const services = [
-  { name: "Manned guarding", href: "/security-guarding", img: "/services/service-1.jpg" },
-  { name: "Mobile patrols", href: "/security-guarding", img: "/services/service-2.jpg" },
-  { name: "Key holding", href: "/security-guarding", img: "/services/service-3.jpg" },
+  { name: "Manned guarding", href: "/security-guarding", img: service1 },
+  { name: "Mobile patrols", href: "/security-guarding", img: service2 },
+  { name: "Key holding", href: "/security-guarding", img: service3 },
 ];
 
 export default function HomePage() {
@@ -22,9 +26,9 @@ export default function HomePage() {
         <div className="services">
           {services.map((s) => (
             <div className="service" key={s.name}>
-              <img src={s.img} />
+              <Image src={s.img} alt={s.name} sizes="(max-width: 767px) 105px, 309px" />
               <h3>{s.name}</h3>
-              <Link href={s.href}>Read more</Link>
+              <Link href={s.href}>Read more about security guarding</Link>
             </div>
           ))}
         </div>
