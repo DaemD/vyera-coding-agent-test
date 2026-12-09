@@ -32,10 +32,10 @@ export function HeroSlider() {
           </div>
         </div>
       ))}
-      <button className="arrow prev" type="button" onClick={() => go(-1)}>
+      <button className="arrow prev" type="button" aria-label="Previous slide" onClick={() => go(-1)}>
         <svg width="24" height="24" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" stroke="currentColor" strokeWidth="2" fill="none" /></svg>
       </button>
-      <button className="arrow next" type="button" onClick={() => go(1)}>
+      <button className="arrow next" type="button" aria-label="Next slide" onClick={() => go(1)}>
         <svg width="24" height="24" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke="currentColor" strokeWidth="2" fill="none" /></svg>
       </button>
     </section>
