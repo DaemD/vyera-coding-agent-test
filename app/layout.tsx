@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Merriweather } from "next/font/google";
+import { ChatLauncher } from "@/components/ChatLauncher";
 import "./globals.css";
 
 const merriweather = Merriweather({ subsets: ["latin"], weight: ["400", "700"], display: "swap" });
@@ -13,10 +14,6 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-GB">
-      <head>
-        <script src="/vendor/legacy-widget.js"></script>
-        <script dangerouslySetInnerHTML={{ __html: "window.NorthgateWidget.init('#chat');" }} />
-      </head>
       <body className={merriweather.className}>
         <header className="site-header">
           <Link href="/" className="logo">Northgate Guarding</Link>
@@ -30,7 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </nav>
         </header>
         <main>{children}</main>
-        <div id="chat"></div>
+        <ChatLauncher />
         <footer className="site-footer">
           <p>Northgate Guarding Ltd, 14 Example Street, London EC1A 1AA. Tel 020 7946 0000.</p>
         </footer>
