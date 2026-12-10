@@ -8,7 +8,7 @@ export function SocialLinks({ className }: { className?: string }) {
   return (
     <div className={className}>
       {Object.entries(icons).map(([name, d]) => (
-        <a key={name} href={`https://www.${name === "x" ? "x" : name}.com/`} className="social" aria-label={name === "linkedin" ? "LinkedIn" : name === "x" ? "X" : "Facebook"}>
+        <a key={name} href={`https://www.${name === "x" ? "x" : name}.com/`} className="social">
           <svg width="20" height="20" viewBox="0 0 24 24"><path d={d} fill="currentColor" /></svg>
         </a>
       ))}
