@@ -1,9 +1,8 @@
 .footer { background: var(--navy); color: #fff; padding: 40px 32px 24px; }
 .cols { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 24px; max-width: 1100px; margin: 0 auto; }
 .cols a { display: block; color: #d6dde6; text-decoration: none; margin: 6px 0; }
-.cols h3 { margin: 12px 0 6px; font-size: 18px; }
 .brand { font-size: 20px; }
-.tagline { font-family: var(--font-dancing-script), cursive; font-size: 22px; color: var(--muted-dark); }
+.tagline { font-family: "Dancing Script", cursive; font-size: 22px; color: var(--muted-dark); }
 .small { color: var(--muted-dark); font-size: 14px; margin: 4px 0; }
 .legal { color: var(--muted-dark); font-size: 13px; text-align: center; margin-top: 32px; }
 .social { display: flex; gap: 12px; margin-top: 12px; color: #d6dde6; }
