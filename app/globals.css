@@ -64,7 +64,8 @@ h4 { margin: 12px 0 6px; font-size: 18px; }
 .post img { width: 100%; display: block; }
 .post span, .post h3 { padding: 0 14px; display: block; }
 
-.cta-band { margin: 24px -24px; padding: 64px 32px; color: #fff; text-align: center; background: url(/images/cta-bg.jpg) center / cover; }
+.cta-band { margin: 24px -24px; padding: 64px 32px; color: #fff; text-align: center; position: relative; }
+.cta-band h2, .cta-band p, .cta-band .btn { position: relative; z-index: 1; }
 
 .contact form { display: grid; gap: 12px; max-width: 560px; }
 .contact input, .contact textarea { font: inherit; padding: 12px; border: 1px solid var(--line); border-radius: 6px; }
