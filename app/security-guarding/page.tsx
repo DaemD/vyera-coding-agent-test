@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { CTA } from "@/components/CTA";
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Security Guarding in London | SIA-Licensed Officers | Northgate",
+  description:
+    "SIA-licensed, BS 7858-screened security officers for offices, retail and construction sites across London. Officers on site within 2 hours.",
 };
 
 export default function SecurityGuardingPage() {
