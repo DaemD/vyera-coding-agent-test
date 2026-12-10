@@ -14,6 +14,9 @@ import client3 from "@/public/images/clients/client-3.png";
 import client4 from "@/public/images/clients/client-4.png";
 import client5 from "@/public/images/clients/client-5.png";
 import client6 from "@/public/images/clients/client-6.png";
+import service1 from "@/public/services/service-1.jpg";
+import service2 from "@/public/services/service-2.jpg";
+import service3 from "@/public/services/service-3.jpg";
 
 export const slides = [
   { img: hero1, title: "Security you can count on, day and night", text: "SIA-licensed officers for offices, retail and construction sites across London." },
@@ -22,9 +25,9 @@ export const slides = [
 ];
 
 export const services = [
-  { name: "Manned guarding", text: "Trained officers on site, from a single night shift to round-the-clock cover.", img: "/services/service-1.jpg", href: "/security-guarding" },
-  { name: "Mobile patrols", text: "Random patrol visits with photo reports sent to you the same night.", img: "/services/service-2.jpg", href: "/security-guarding" },
-  { name: "Key holding", text: "Your keys held safely and alarms answered within 30 minutes.", img: "/services/service-3.jpg", href: "/security-guarding" },
+  { name: "Manned guarding", text: "Trained officers on site, from a single night shift to round-the-clock cover.", img: service1, href: "/security-guarding" },
+  { name: "Mobile patrols", text: "Random patrol visits with photo reports sent to you the same night.", img: service2, href: "/security-guarding" },
+  { name: "Key holding", text: "Your keys held safely and alarms answered within 30 minutes.", img: service3, href: "/security-guarding" },
 ];
 
 export const stats = [
