@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { slides } from "@/lib/content";
 
 export function HeroSlider() {
@@ -13,8 +14,15 @@ export function HeroSlider() {
   return (
     <section className="hero-slider">
       {slides.map((s, n) => (
-        <div key={s.img} className={n === i ? "slide active" : "slide"}>
-          <img src={s.img} loading="lazy" className="slide-img" />
+        <div key={s.title} className={n === i ? "slide active" : "slide"}>
+          <Image
+            src={s.img}
+            alt=""
+            className="slide-img"
+            style={{ height: "auto" }}
+            sizes="(max-width: 700px) 412px, 1148px"
+            {...(n === 0 ? { priority: true, fetchPriority: "high" as const } : { loading: "lazy" as const })}
+          />
           <div className="slide-text">
             <h1>{s.title}</h1>
             <p>{s.text}</p>

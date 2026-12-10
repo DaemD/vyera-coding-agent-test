@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { posts } from "@/lib/content";
 
 export function BlogPreview() {
@@ -7,7 +8,7 @@ export function BlogPreview() {
       <div className="posts">
         {posts.map((p) => (
           <a key={p.title} href={p.href} className="post">
-            <img src={p.img} alt="" />
+            <Image src={p.img} alt="" style={{ height: "auto" }} sizes="(max-width: 700px) 172px, 353px" />
             <span className="muted">{p.date}</span>
             <h3>{p.title}</h3>
           </a>
