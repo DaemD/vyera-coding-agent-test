@@ -11,18 +11,18 @@ export function Footer() {
           <p className={styles.tagline}>Keeping London safe since 2012</p>
         </div>
         <div>
-          <h4>Services</h4>
+          <h3 className={styles.heading}>Services</h3>
           <Link href="/security-guarding">Manned guarding</Link>
           <Link href="/security-guarding">Mobile patrols</Link>
           <Link href="/security-guarding">Key holding</Link>
         </div>
         <div>
-          <h4>Company</h4>
+          <h3 className={styles.heading}>Company</h3>
           <Link href="/about">About</Link>
           <Link href="/pricing">Pricing</Link>
         </div>
         <div>
-          <h4>Contact</h4>
+          <h3 className={styles.heading}>Contact</h3>
           <p className={styles.small}>14 Example Street, London EC1A 1AA</p>
           <p className={styles.small}>Tel 020 7946 0000</p>
           <SocialLinks className={styles.social} />
