@@ -24,7 +24,7 @@ export function ServiceCard({ name, text, img, href }: Props) {
       />
       <h3 className={styles.heading}>{name}</h3>
       <p className={styles.text}>{text}</p>
-      <a href={href}>Learn more</a>
+      <a href={href}>{name}</a>
     </article>
   );
 }
