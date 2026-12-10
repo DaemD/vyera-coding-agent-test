@@ -4,11 +4,17 @@ const icons = {
   facebook: "M14 8h3V4h-3c-2.8 0-4 1.8-4 4.4V11H7v4h3v7h4v-7h3l1-4h-4V8.6c0-.4.2-.6 1-.6z",
 };
 
+const labels = {
+  linkedin: "LinkedIn",
+  x: "X",
+  facebook: "Facebook",
+};
+
 export function SocialLinks({ className }: { className?: string }) {
   return (
     <div className={className}>
       {Object.entries(icons).map(([name, d]) => (
-        <a key={name} href={`https://www.${name === "x" ? "x" : name}.com/`} className="social">
+        <a key={name} href={`https://www.${name === "x" ? "x" : name}.com/`} className="social" aria-label={labels[name as keyof typeof labels]}>
           <svg width="20" height="20" viewBox="0 0 24 24"><path d={d} fill="currentColor" /></svg>
         </a>
       ))}
