@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { clients } from "@/lib/content";
 
 export function TrustBar() {
@@ -5,8 +6,8 @@ export function TrustBar() {
     <section className="trust">
       <p className="muted">Trusted by offices, shops and builders across London</p>
       <div className="logos">
-        {clients.map((src) => (
-          <img key={src} src={src} />
+        {clients.map((src, n) => (
+          <Image key={n} src={src} alt="Client logo" width={144} height={48} />
         ))}
       </div>
     </section>
