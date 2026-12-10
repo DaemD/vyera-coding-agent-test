@@ -81,6 +81,7 @@ h4 { margin: 12px 0 6px; font-size: 18px; }
 .faq dd { margin: 4px 0 0; }
 .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .plan { border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
+.plan h3 { font-size: 1.5em; margin: 0.83em 0; }
 .hero { padding: 48px 0; }
 .hero-img { width: 100%; display: block; margin-bottom: 24px; }
 .cta { display: inline-block; background: var(--navy); color: #fff; padding: 12px 20px; border-radius: 6px; text-decoration: none; }
