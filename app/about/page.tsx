@@ -3,6 +3,7 @@ import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "About | Northgate Guarding",
+  description: "Northgate Guarding was founded in 2012 and now has 140 officers across London.",
 };
 
 export default function AboutPage() {
