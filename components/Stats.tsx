@@ -1,13 +1,12 @@
 import { stats } from "@/lib/content";
-import { StatNum } from "@/components/StatNum";
 
-// The numbers count up in the StatNum client component.
+// The numbers count up with jQuery (inline script in the layout).
 export function Stats() {
   return (
     <section className="stats">
       {stats.map((s) => (
         <div key={s.label} className="stat">
-          <StatNum to={s.to} />
+          <span className="stat-num" data-to={s.to}>0</span>
           <span className="stat-label">{s.label}</span>
         </div>
       ))}

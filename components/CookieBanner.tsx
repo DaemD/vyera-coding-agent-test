@@ -23,7 +23,7 @@ export function CookieBanner() {
     <div className="cookie-banner">
       <p>We use cookies to understand how visitors use our site.</p>
       <button type="button" className="btn btn-small" onClick={() => close("yes")}>Accept</button>
-      <button type="button" className="cookie-close" aria-label="Close cookie banner" onClick={() => close("no")}>
+      <button type="button" className="cookie-close" onClick={() => close("no")}>
         <svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="2" /></svg>
       </button>
     </div>
