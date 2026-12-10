@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { HeroSlider } from "@/components/HeroSlider";
 import { TrustBar } from "@/components/TrustBar";
 import { Services } from "@/components/Services";
@@ -7,6 +8,10 @@ import { Team } from "@/components/Team";
 import { BlogPreview } from "@/components/BlogPreview";
 import { CtaBand } from "@/components/CtaBand";
 import { ContactForm } from "@/components/ContactForm";
+
+export const metadata: Metadata = {
+  description: "Northgate Guarding provides manned guarding, mobile patrols and key holding for offices, retail and construction sites across London.",
+};
 
 export default function HomePage() {
   return (
