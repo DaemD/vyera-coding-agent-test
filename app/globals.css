@@ -6,7 +6,7 @@
   --line: #e3e6ea;
   --accent: #f2b134;
 }
-body { font-family: "Merriweather", Georgia, serif; margin: 0; color: var(--ink); background: #f7f8fa; }
+body { font-family: var(--font-merriweather), Georgia, serif; margin: 0; color: var(--ink); background: #f7f8fa; }
 a { color: var(--navy); }
 .muted { color: var(--muted); }
 .btn { display: inline-block; background: var(--navy); color: #fff; padding: 12px 22px; border-radius: 6px; text-decoration: none; border: 0; font: inherit; cursor: pointer; }
@@ -69,6 +69,8 @@ h4 { margin: 12px 0 6px; font-size: 18px; }
 .contact form { display: grid; gap: 12px; max-width: 560px; }
 .contact input, .contact textarea { font: inherit; padding: 12px; border: 1px solid var(--line); border-radius: 6px; }
 .error { color: #b42318; }
+
+.chat-launcher { position: fixed; right: 16px; bottom: 96px; z-index: 10; }
 
 .cookie-banner { position: fixed; left: 16px; right: 16px; bottom: 16px; display: flex; align-items: center; gap: 16px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12); z-index: 20; }
 .cookie-banner p { margin: 0; flex: 1; color: var(--muted); }
