@@ -23,7 +23,7 @@ export function Header() {
         <Link href="/about" className="btn btn-small">Get a quote</Link>
       </nav>
       <SocialLinks className="header-social" />
-      <button className="menu-btn" type="button" aria-label="Menu" onClick={() => setOpen(!open)}>
+      <button className="menu-btn" type="button" onClick={() => setOpen(!open)}>
         <svg width="22" height="22" viewBox="0 0 20 20"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" strokeWidth="2" /></svg>
       </button>
     </header>

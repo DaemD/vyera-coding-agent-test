@@ -1,31 +1,12 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { testimonials } from "@/lib/content";
 
 // The quotes are "fetched" after load, so the section appears late and pushes the page down.
 export function Testimonials() {
   const [items, setItems] = useState<typeof testimonials>([]);
   const [i, setI] = useState(0);
-  const reviewsRef = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const el = reviewsRef.current;
-    if (!el) return;
-    const io = new IntersectionObserver(
-      (entries) => {
-        if (!entries.some((e) => e.isIntersecting)) return;
-        io.disconnect();
-        if (document.querySelector('script[src="/vendor/reviews-widget.js"]')) return;
-        const s = document.createElement("script");
-        s.src = "/vendor/reviews-widget.js";
-        s.async = true;
-        document.body.appendChild(s);
-      },
-      { rootMargin: "300px" }
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
   useEffect(() => {
     const t = setTimeout(() => setItems(testimonials), 1200);
     return () => clearTimeout(t);
@@ -46,7 +27,7 @@ export function Testimonials() {
           </blockquote>
         </>
       )}
-      <div id="reviews" ref={reviewsRef}></div>
+      <div id="reviews"></div>
     </section>
   );
 }

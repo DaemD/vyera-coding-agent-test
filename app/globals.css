@@ -1,12 +1,12 @@
 :root {
   --navy: #12355b;
   --ink: #1d2430;
-  --muted: #5a6472;
+  --muted: #a3aab4;
   --muted-dark: #3e5068;
   --line: #e3e6ea;
   --accent: #f2b134;
 }
-body { font-family: var(--font-merriweather), Georgia, serif; margin: 0; color: var(--ink); background: #f7f8fa; }
+body { font-family: "Merriweather", Georgia, serif; margin: 0; color: var(--ink); background: #f7f8fa; }
 a { color: var(--navy); }
 .muted { color: var(--muted); }
 .btn { display: inline-block; background: var(--navy); color: #fff; padding: 12px 22px; border-radius: 6px; text-decoration: none; border: 0; font: inherit; cursor: pointer; }
@@ -36,7 +36,7 @@ h4 { margin: 12px 0 6px; font-size: 18px; }
 .hero-slider { position: relative; margin: 0 -24px; min-height: 420px; overflow: hidden; background: var(--navy); }
 .slide { display: none; position: relative; }
 .slide.active { display: block; }
-.slide-img { width: 100%; height: auto; display: block; }
+.slide-img { width: 100%; display: block; }
 .slide-text { position: absolute; left: 6%; bottom: 12%; max-width: 560px; color: #fff; }
 .slide-text h1 { font-size: 42px; line-height: 1.1; margin: 0 0 12px; }
 .arrow { position: absolute; top: 50%; background: rgba(255, 255, 255, 0.85); border: 0; border-radius: 50%; width: 44px; height: 44px; cursor: pointer; }
@@ -56,16 +56,15 @@ h4 { margin: 12px 0 6px; font-size: 18px; }
 
 .team { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .team figure { margin: 0; }
-.team img { width: 100%; height: auto; border-radius: 8px; }
+.team img { width: 100%; border-radius: 8px; }
 .team figcaption { display: flex; flex-direction: column; margin-top: 8px; }
 
 .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .post { text-decoration: none; color: inherit; background: #fff; border-radius: 10px; overflow: hidden; padding-bottom: 12px; }
-.post img { width: 100%; height: auto; display: block; }
+.post img { width: 100%; display: block; }
 .post span, .post h3 { padding: 0 14px; display: block; }
 
-.cta-band { margin: 24px -24px; padding: 64px 32px; color: #fff; text-align: center; position: relative; overflow: hidden; }
-.cta-band > :not(.cta-band-bg) { position: relative; }
+.cta-band { margin: 24px -24px; padding: 64px 32px; color: #fff; text-align: center; background: url(/images/cta-bg.jpg) center / cover; }
 
 .contact form { display: grid; gap: 12px; max-width: 560px; }
 .contact input, .contact textarea { font: inherit; padding: 12px; border: 1px solid var(--line); border-radius: 6px; }
