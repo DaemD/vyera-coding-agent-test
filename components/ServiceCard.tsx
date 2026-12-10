@@ -7,9 +7,9 @@ export function ServiceCard({ name, text, img, href }: Props) {
   return (
     <article className={styles.card}>
       <Image src={img} alt={name} className={styles.img} style={{ height: "auto" }} sizes="(max-width: 700px) 330px, 319px" />
-      <h4>{name}</h4>
+      <h3 className={styles.title}>{name}</h3>
       <p className={styles.text}>{text}</p>
-      <a href={href}>Learn more</a>
+      <a href={href}>Read more about {name.toLowerCase()}</a>
     </article>
   );
 }
