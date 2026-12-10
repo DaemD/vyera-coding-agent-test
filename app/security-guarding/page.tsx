@@ -3,6 +3,8 @@ import { CTA } from "@/components/CTA";
 
 export const metadata: Metadata = {
   title: "Services",
+  description:
+    "SIA-licensed security guards for offices, retail units and construction sites across London, day and night. Usually on site within 2 hours.",
 };
 
 export default function SecurityGuardingPage() {
