@@ -4,6 +4,7 @@ import teamPhoto from "@/public/team.jpg";
 
 export const metadata: Metadata = {
   title: "About | Northgate Guarding",
+  description: "About Northgate Guarding, a London security firm since 2012. Meet the team behind our guarding, patrols and key holding.",
 };
 
 export default function AboutPage() {
