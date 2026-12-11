@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { team } from "@/lib/content";
 
 export function Team() {
@@ -8,13 +7,7 @@ export function Team() {
       <div className="team">
         {team.map((m) => (
           <figure key={m.name}>
-            <Image
-              src={m.img}
-              alt={m.name}
-              loading="lazy"
-              sizes="(max-width: 600px) 172px, 260px"
-              style={{ height: "auto" }}
-            />
+            <img src={m.img} alt={m.name} loading="lazy" />
             <figcaption>
               <strong>{m.name}</strong>
               <span className="muted">{m.role}</span>

@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { slides } from "@/lib/content";
 
 export function HeroSlider() {
@@ -14,16 +13,8 @@ export function HeroSlider() {
   return (
     <section className="hero-slider">
       {slides.map((s, n) => (
-        <div key={s.title} className={n === i ? "slide active" : "slide"}>
-          <Image
-            src={s.img}
-            alt={n === 0 ? s.text : ""}
-            priority={n === 0}
-            fetchPriority={n === 0 ? "high" : "auto"}
-            sizes="(max-width: 600px) 412px, 1148px"
-            className="slide-img"
-            style={{ height: "auto" }}
-          />
+        <div key={s.img} className={n === i ? "slide active" : "slide"}>
+          <img src={s.img} loading="lazy" className="slide-img" />
           <div className="slide-text">
             <h1>{s.title}</h1>
             <p>{s.text}</p>
@@ -31,10 +22,10 @@ export function HeroSlider() {
           </div>
         </div>
       ))}
-      <button className="arrow prev" type="button" aria-label="Previous slide" onClick={() => go(-1)}>
+      <button className="arrow prev" type="button" onClick={() => go(-1)}>
         <svg width="24" height="24" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" stroke="currentColor" strokeWidth="2" fill="none" /></svg>
       </button>
-      <button className="arrow next" type="button" aria-label="Next slide" onClick={() => go(1)}>
+      <button className="arrow next" type="button" onClick={() => go(1)}>
         <svg width="24" height="24" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke="currentColor" strokeWidth="2" fill="none" /></svg>
       </button>
     </section>

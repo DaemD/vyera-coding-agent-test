@@ -1,12 +1,12 @@
 :root {
   --navy: #12355b;
   --ink: #1d2430;
-  --muted: #5f6876;
-  --muted-dark: #c9d6e5;
+  --muted: #a3aab4;
+  --muted-dark: #3e5068;
   --line: #e3e6ea;
   --accent: #f2b134;
 }
-body { font-family: var(--font-merriweather), Georgia, serif; margin: 0; color: var(--ink); background: #f7f8fa; }
+body { font-family: "Merriweather", Georgia, serif; margin: 0; color: var(--ink); background: #f7f8fa; }
 a { color: var(--navy); }
 .muted { color: var(--muted); }
 .btn { display: inline-block; background: var(--navy); color: #fff; padding: 12px 22px; border-radius: 6px; text-decoration: none; border: 0; font: inherit; cursor: pointer; }
@@ -64,14 +64,11 @@ h4 { margin: 12px 0 6px; font-size: 18px; }
 .post img { width: 100%; display: block; }
 .post span, .post h3 { padding: 0 14px; display: block; }
 
-.cta-band { position: relative; isolation: isolate; margin: 24px -24px; padding: 64px 32px; color: #fff; text-align: center; }
-.cta-band .cta-bg { z-index: -1; }
+.cta-band { margin: 24px -24px; padding: 64px 32px; color: #fff; text-align: center; background: url(/images/cta-bg.jpg) center / cover; }
 
 .contact form { display: grid; gap: 12px; max-width: 560px; }
 .contact input, .contact textarea { font: inherit; padding: 12px; border: 1px solid var(--line); border-radius: 6px; }
 .error { color: #b42318; }
-
-.chat-launcher { position: fixed; right: 16px; bottom: 96px; z-index: 10; }
 
 .cookie-banner { position: fixed; left: 16px; right: 16px; bottom: 16px; display: flex; align-items: center; gap: 16px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12); z-index: 20; }
 .cookie-banner p { margin: 0; flex: 1; color: var(--muted); }
@@ -81,7 +78,6 @@ h4 { margin: 12px 0 6px; font-size: 18px; }
 .faq dd { margin: 4px 0 0; }
 .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .plan { border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
-.plan h3 { font-size: 1.5em; margin: 0.83em 0; }
 .hero { padding: 48px 0; }
 .hero-img { width: 100%; display: block; margin-bottom: 24px; }
 .cta { display: inline-block; background: var(--navy); color: #fff; padding: 12px 20px; border-radius: 6px; text-decoration: none; }

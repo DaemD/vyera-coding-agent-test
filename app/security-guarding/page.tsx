@@ -3,7 +3,6 @@ import { CTA } from "@/components/CTA";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Manned guarding for offices, shops and building sites across London, with trained officers on site around the clock.",
 };
 
 export default function SecurityGuardingPage() {

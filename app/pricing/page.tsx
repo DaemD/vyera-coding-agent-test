@@ -17,16 +17,13 @@ export default function PricingPage() {
     <>
       <h1>Pricing</h1>
       <div className="plans">
-        {plans.map((p) => {
-          const Heading = p.name === "Key holding" ? "h3" : "h2";
-          return (
-            <div className="plan" key={p.name}>
-              <Heading>{p.name}</Heading>
-              <p>{p.price}</p>
-              <p>{p.note}</p>
-            </div>
-          );
-        })}
+        {plans.map((p) => (
+          <div className="plan" key={p.name}>
+            <h2>{p.name}</h2>
+            <p>{p.price}</p>
+            <p>{p.note}</p>
+          </div>
+        ))}
       </div>
       <CTA text="Request a quote" href="/about" />
     </>
