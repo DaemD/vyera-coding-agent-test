@@ -3,6 +3,8 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CookieBanner } from "@/components/CookieBanner";
 import { ChatLauncher } from "@/components/ChatLauncher";
+import { ReviewsLoader } from "@/components/ReviewsLoader";
+import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -20,7 +22,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
         <script src="/vendor/cookie-consent.js"></script>
-        <script src="/vendor/analytics.js"></script>
       </head>
       <body>
         <Header />
@@ -28,7 +29,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <div id="chat"><ChatLauncher /></div>
         <Footer />
         <CookieBanner />
-        <script src="/vendor/reviews-widget.js"></script>
+        <ReviewsLoader />
+        <Script src="/vendor/analytics.js" strategy="lazyOnload" />
         <script dangerouslySetInnerHTML={{ __html: countUp }} />
       </body>
     </html>
