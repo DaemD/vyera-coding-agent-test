@@ -6,7 +6,7 @@ export function TrustBar() {
       <p className="muted">Trusted by offices, shops and builders across London</p>
       <div className="logos">
         {clients.map((src) => (
-          <img key={src} src={src} />
+          <img key={src} src={src} width="144" height="48" />
         ))}
       </div>
     </section>
