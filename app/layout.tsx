@@ -5,7 +5,21 @@ import { CookieBanner } from "@/components/CookieBanner";
 import { ChatLauncher } from "@/components/ChatLauncher";
 import { ReviewsLoader } from "@/components/ReviewsLoader";
 import Script from "next/script";
+import { Merriweather, Dancing_Script } from "next/font/google";
 import "./globals.css";
+
+const merriweather = Merriweather({
+  weight: ["400", "700"],
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-merriweather",
+});
+
+const dancingScript = Dancing_Script({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-dancing-script",
+});
 
 export const metadata: Metadata = {
   title: "Northgate Guarding | Security services in London",
@@ -13,9 +27,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-GB">
+    <html lang="en-GB" className={`${merriweather.variable} ${dancingScript.variable}`}>
       <head>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Dancing+Script&display=block" />
         <script src="/vendor/cookie-consent.js"></script>
       </head>
       <body>
