@@ -6,7 +6,7 @@ export function ServiceCard({ name, text, img, href }: Props) {
   return (
     <article className={styles.card}>
       <img src={img} alt={name} className={styles.img} />
-      <h4>{name}</h4>
+      <h3 className={styles.title}>{name}</h3>
       <p className={styles.text}>{text}</p>
       <a href={href}>Learn more</a>
     </article>
