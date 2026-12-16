@@ -11,7 +11,7 @@ export function Footer() {
           <p className={styles.tagline}>Keeping London safe since 2012</p>
         </div>
         <div>
-          <h4>Services</h4>
+          <h3 className={styles.heading}>Services</h3>
           <Link href="/security-guarding">Manned guarding</Link>
           <Link href="/security-guarding">Mobile patrols</Link>
           <Link href="/security-guarding">Key holding</Link>
