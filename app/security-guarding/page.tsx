@@ -3,6 +3,7 @@ import { CTA } from "@/components/CTA";
 
 export const metadata: Metadata = {
   title: "Services",
+  description: "Security guarding in London from Northgate Guarding: manned guards, mobile patrols and key holding for offices, shops and building sites.",
 };
 
 export default function SecurityGuardingPage() {
